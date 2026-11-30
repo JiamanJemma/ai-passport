@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.jemma.ielts-watcher</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/moxuan/Desktop/开发/ai-passport/tools/ielts/watch_courseware.sh</string>
+    </array>
+
+    <key>WatchPaths</key>
+    <array>
+        <string>/Users/moxuan/Desktop/留学/雅思</string>
+        <string>/Users/moxuan/Desktop/留学/雅思/listening</string>
+        <string>/Users/moxuan/Desktop/留学/雅思/reading</string>
+        <string>/Users/moxuan/Desktop/留学/雅思/speaking</string>
+    </array>
+
+    <key>StandardOutPath</key>
+    <string>/Users/moxuan/.cache/ielts-watcher/stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/moxuan/.cache/ielts-watcher/stderr.log</string>
+</dict>
+</plist>

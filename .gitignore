@@ -4,6 +4,10 @@ sdkconfig.old
 managed_components/
 .vscode/
 .idea/
+.cache/
+
+# Generated binary — rebuild with: tools/ielts/update.sh
+main/audio_blob.bin
 
 # Generated repository-local links; canonical skill sources live in skills/.
 /.agents/skills/passport-develop
@@ -11,3 +15,4 @@ managed_components/
 /.agents/skills/passport-build
 /.agents/skills/passport-device-test
 /.agents/skills/passport-debug
+sdkconfig 2
