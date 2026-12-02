@@ -167,7 +167,7 @@ void card_ui_show_front(card_ui_t *ui, const card_entry_t *card,
         lv_label_set_text(ui->box_indicator, box_chars[box]);
     }
 
-    lv_label_set_text(ui->hint_label, "UP: replay  OK: flip  LONG: exit");
+    lv_label_set_text(ui->hint_label, "DN: got it  OK: flip  UP: play");
     lv_obj_scroll_to_y(ui->content_panel, 0, LV_ANIM_OFF);
     ui->layer = LAYER_FRONT;
 }
@@ -194,7 +194,7 @@ void card_ui_show_back(card_ui_t *ui, const card_entry_t *card) {
     lv_label_set_text(ui->explain_text, tag);
     lv_obj_set_style_text_color(ui->explain_text, lv_color_hex(CLR_DIM), 0);
 
-    lv_label_set_text(ui->hint_label, "UP/OK: got it  DN: forgot");
+    lv_label_set_text(ui->hint_label, "DN/OK: got it  UP: forgot");
     lv_obj_scroll_to_y(ui->content_panel, 0, LV_ANIM_OFF);
     ui->layer = LAYER_BACK;
 }
@@ -243,29 +243,54 @@ void card_ui_show_home(card_ui_t *ui, uint16_t due_count,
     int accuracy = (total_reviewed > 0)
         ? (int)((uint32_t)total_correct * 100 / total_reviewed) : 0;
 
+    uint16_t total_cards = 0;
+    for (int i = 0; i < LEITNER_BOX_COUNT; i++) total_cards += box_counts[i];
+
     snprintf(buf, sizeof(buf),
-        "Cards due today: %u\n\n"
-        "Box 1: %u  Box 2: %u\n"
-        "Box 3: %u  Box 4: %u\n"
-        "Box 5: %u\n\n"
-        "Accuracy: %d%%\n"
-        "Total reviews: %u",
+        "IELTS Vocabulary\n"
+        "Total: %u words\n\n"
+        "Today: %u due\n\n"
+        "New:%u  Learning:%u\n"
+        "Review:%u  Good:%u\n"
+        "Mastered:%u\n\n"
+        "Accuracy: %d%%",
+        (unsigned)total_cards,
         (unsigned)due_count,
         (unsigned)box_counts[0], (unsigned)box_counts[1],
         (unsigned)box_counts[2], (unsigned)box_counts[3],
         (unsigned)box_counts[4],
-        accuracy, (unsigned)total_reviewed);
+        accuracy);
 
     lv_label_set_text(ui->explain_text, buf);
 
     lv_label_set_text(ui->box_indicator, "");
 
     if (due_count > 0) {
-        lv_label_set_text(ui->hint_label, "OK: start review");
+        lv_label_set_text(ui->hint_label, "OK: start  UP: next day");
     } else {
-        lv_label_set_text(ui->hint_label, "All done for today!");
+        lv_label_set_text(ui->hint_label, "Done today!  UP: next day");
     }
     ui->layer = LAYER_FRONT;
+}
+
+void card_ui_show_result(card_ui_t *ui, bool correct, uint8_t dest_box) {
+    hide_all_content(ui);
+    lv_obj_set_style_flex_main_place(ui->content_panel, LV_FLEX_ALIGN_CENTER, 0);
+    lv_obj_clear_flag(ui->front_word, LV_OBJ_FLAG_HIDDEN);
+
+    static const char *box_names[] = {"New", "Learning", "Review", "Good", "Mastered"};
+    char buf[64];
+    if (correct) {
+        snprintf(buf, sizeof(buf), "OK!\n-> %s",
+                 dest_box < LEITNER_BOX_COUNT ? box_names[dest_box] : "?");
+        lv_obj_set_style_text_color(ui->front_word, lv_color_hex(CLR_GREEN), 0);
+    } else {
+        snprintf(buf, sizeof(buf), "Again\n-> %s", box_names[0]);
+        lv_obj_set_style_text_color(ui->front_word, lv_color_hex(CLR_RED), 0);
+    }
+    lv_label_set_text(ui->front_word, buf);
+    lv_label_set_text(ui->hint_label, "");
+    lv_label_set_text(ui->box_indicator, "");
 }
 
 void card_ui_show_done(card_ui_t *ui, uint16_t reviewed,

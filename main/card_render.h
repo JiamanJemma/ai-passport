@@ -38,5 +38,7 @@ void card_ui_show_home(card_ui_t *ui, uint16_t due_count,
                        const uint16_t box_counts[LEITNER_BOX_COUNT],
                        uint16_t total_reviewed, uint16_t total_correct);
 
+void card_ui_show_result(card_ui_t *ui, bool correct, uint8_t dest_box);
+
 void card_ui_show_done(card_ui_t *ui, uint16_t reviewed,
                        uint16_t correct, uint16_t total);

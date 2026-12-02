@@ -20,7 +20,7 @@
 static const char *TAG = "leitner_app";
 
 #define INPUT_QUEUE_DEPTH 8
-#define MAX_DUE_CARDS     200
+#define MAX_DUE_CARDS     300
 
 typedef enum {
     APP_HOME = 0,
@@ -43,6 +43,7 @@ static size_t s_due_count;
 static size_t s_current;
 static uint16_t s_session_correct;
 static uint16_t s_session_reviewed;
+static lv_timer_t *s_advance_timer;
 
 static void show_home(void) {
     uint16_t box_counts[LEITNER_BOX_COUNT];
@@ -72,10 +73,16 @@ static void start_review(void) {
     audio_player_play(ci);
 }
 
-static void advance_card(void) {
+static void advance_timer_cb(lv_timer_t *timer) {
+    (void)timer;
+    lv_timer_delete(s_advance_timer);
+    s_advance_timer = NULL;
+
     s_current++;
     if (s_current >= s_due_count) {
+        s_ctx.today++;
         leitner_save(&s_ctx);
+        ESP_LOGI(TAG, "Session done, day advanced to %u", (unsigned)s_ctx.today);
         card_ui_show_done(&s_ui, s_session_reviewed, s_session_correct,
                           (uint16_t)s_due_count);
         s_state = APP_DONE;
@@ -83,10 +90,19 @@ static void advance_card(void) {
     }
 
     uint16_t ci = s_due_indices[s_current];
+    lv_obj_set_style_text_color(s_ui.front_word, lv_color_hex(0xE8E8E8), 0);
     card_ui_show_front(&s_ui, &g_cards[ci],
                        s_ctx.states[ci].box,
                        (uint16_t)s_current, (uint16_t)s_due_count);
     audio_player_play(ci);
+}
+
+static void show_result_and_advance(bool correct, uint8_t dest_box) {
+    card_ui_show_result(&s_ui, correct, dest_box);
+    s_ui.layer = LAYER_EXPLAIN;
+    if (s_advance_timer) lv_timer_delete(s_advance_timer);
+    s_advance_timer = lv_timer_create(advance_timer_cb, 800, NULL);
+    lv_timer_set_repeat_count(s_advance_timer, 1);
 }
 
 static void handle_home_key(bsp_btn_t btn, bsp_btn_ev_t ev) {
@@ -114,31 +130,38 @@ static void handle_review_key(bsp_btn_t btn, bsp_btn_ev_t ev) {
 
     switch (s_ui.layer) {
     case LAYER_FRONT:
-        if (btn == BSP_BTN_OK || btn == BSP_BTN_DOWN) {
+        if (btn == BSP_BTN_OK) {
             audio_player_stop();
             card_ui_show_back(&s_ui, card);
+        } else if (btn == BSP_BTN_DOWN) {
+            audio_player_stop();
+            leitner_mark_correct(&s_ctx, ci);
+            s_session_correct++;
+            s_session_reviewed++;
+            uint8_t nb = s_ctx.states[ci].box;
+            show_result_and_advance(true, nb);
         } else if (btn == BSP_BTN_UP) {
             audio_player_play(ci);
         }
         break;
 
     case LAYER_BACK:
-        if (btn == BSP_BTN_UP || btn == BSP_BTN_OK) {
+        if (btn == BSP_BTN_DOWN || btn == BSP_BTN_OK) {
             audio_player_stop();
             leitner_mark_correct(&s_ctx, ci);
             s_session_correct++;
             s_session_reviewed++;
-            advance_card();
-        } else if (btn == BSP_BTN_DOWN) {
+            uint8_t new_box = s_ctx.states[ci].box;
+            show_result_and_advance(true, new_box);
+        } else if (btn == BSP_BTN_UP) {
             audio_player_stop();
             leitner_mark_wrong(&s_ctx, ci);
             s_session_reviewed++;
-            advance_card();
+            show_result_and_advance(false, 0);
         }
         break;
 
     case LAYER_EXPLAIN:
-        advance_card();
         break;
     }
 }
