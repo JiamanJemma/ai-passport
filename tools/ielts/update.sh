@@ -3,6 +3,7 @@
 # 用法: ./update.sh          — 全流程（提取+音频+字体+编译+刷固件）
 #       ./update.sh --no-audio — 跳过音频生成（快速更新卡片内容）
 #       ./update.sh --no-flash — 只编译不刷
+#       ./update.sh --init    — 首次刷机（含 bootloader + 分区表，会清进度）
 set -euo pipefail
 
 PROJ_DIR="$(cd "$(dirname "$0")/../.." && pwd)"
@@ -14,10 +15,12 @@ IDF_PATH="$HOME/esp/esp-idf-v5.5.3"
 
 SKIP_AUDIO=false
 SKIP_FLASH=false
+FULL_FLASH=false
 for arg in "$@"; do
     case "$arg" in
         --no-audio) SKIP_AUDIO=true ;;
         --no-flash) SKIP_FLASH=true ;;
+        --init)     FULL_FLASH=true ;;
     esac
 done
 
@@ -73,8 +76,13 @@ if [ "$SKIP_FLASH" = false ]; then
         echo "[6/6] 未检测到设备，跳过刷固件"
         echo "  连接后手动: idf.py -p /dev/cu.usbmodemXXXX app-flash"
     else
-        echo "[6/6] 刷固件 → $PORT （仅 app，保留学习进度）..."
-        idf.py -p "$PORT" app-flash 2>&1 | tail -3
+        if [ "$FULL_FLASH" = true ]; then
+            echo "[6/6] 首次刷机（含 bootloader）→ $PORT ..."
+            idf.py -p "$PORT" flash 2>&1 | tail -3
+        else
+            echo "[6/6] 刷固件 → $PORT （仅 app，保留学习进度）..."
+            idf.py -p "$PORT" app-flash 2>&1 | tail -3
+        fi
     fi
 else
     echo "[6/6] 跳过刷固件（--no-flash）"

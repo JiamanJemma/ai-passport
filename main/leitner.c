@@ -106,6 +106,13 @@ esp_err_t leitner_load(leitner_ctx_t *ctx) {
         return err;
     }
 
+    if (stored_len % sizeof(card_state_t) != 0) {
+        ESP_LOGE(TAG, "Corrupt NVS blob (size %u not aligned to %u), starting fresh",
+                 (unsigned)stored_len, (unsigned)sizeof(card_state_t));
+        nvs_close(h);
+        return ESP_OK;
+    }
+
     if (stored_len == required) {
         size_t len = required;
         err = nvs_get_blob(h, "states", ctx->states, &len);

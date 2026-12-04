@@ -44,6 +44,7 @@ static size_t s_current;
 static uint16_t s_session_correct;
 static uint16_t s_session_reviewed;
 static lv_timer_t *s_advance_timer;
+#define SAVE_INTERVAL 10
 
 static void show_home(void) {
     uint16_t box_counts[LEITNER_BOX_COUNT];
@@ -103,6 +104,10 @@ static void show_result_and_advance(bool correct, uint8_t dest_box) {
     if (s_advance_timer) lv_timer_delete(s_advance_timer);
     s_advance_timer = lv_timer_create(advance_timer_cb, 800, NULL);
     lv_timer_set_repeat_count(s_advance_timer, 1);
+
+    if (s_session_reviewed % SAVE_INTERVAL == 0) {
+        leitner_save(&s_ctx);
+    }
 }
 
 static void handle_home_key(bsp_btn_t btn, bsp_btn_ev_t ev) {
@@ -230,7 +235,10 @@ void app_main(void) {
         ESP_LOGE(TAG, "Leitner init failed");
         return;
     }
-    leitner_load(&s_ctx);
+    esp_err_t load_err = leitner_load(&s_ctx);
+    if (load_err != ESP_OK) {
+        ESP_LOGW(TAG, "Load failed (%s), starting fresh", esp_err_to_name(load_err));
+    }
     if (s_ctx.today == 0) s_ctx.today = 1;
 
     ESP_LOGI(TAG, "Loaded %u cards, day %u", (unsigned)CARD_COUNT, (unsigned)s_ctx.today);
