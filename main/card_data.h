@@ -28,6 +28,6 @@ typedef struct {
     const char *explanation;
 } card_entry_t;
 
-#define CARD_COUNT 285
+#define CARD_COUNT 407
 
 extern const card_entry_t g_cards[CARD_COUNT];

@@ -1830,6 +1830,831 @@
       "id": "c_0167",
       "type": "vocab",
       "difficulty": "core",
+      "front": "hit",
+      "back": "n.",
+      "example": "China's Hit New Reality Show",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0168",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "top",
+      "back": "v.",
+      "example": "topped the Douban chart",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0169",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "trend",
+      "back": "v.",
+      "example": "topics trended on Weibo",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0170",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "air",
+      "back": "v.",
+      "example": "since airing",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0171",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "break",
+      "back": "v.",
+      "example": "breaking from the tradition",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0172",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "chart",
+      "back": "n.",
+      "example": "topped the Douban chart",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0173",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "debut",
+      "back": "n./v.",
+      "example": "two days of its Oct. 22 debut",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0174",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "viral",
+      "back": "adj.",
+      "example": "latest viral reality show",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0175",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "lift",
+      "back": "v.",
+      "example": "lifting American equities",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0176",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "fall out (with sb)",
+      "back": "phr.",
+      "example": "celebrities who have fallen out",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0177",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be at odds (with)",
+      "back": "phr.",
+      "example": "remained at odds",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0178",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "collapse",
+      "back": "v.",
+      "example": "their friendship collapsed",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0179",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "accusation",
+      "back": "n.",
+      "example": "Xu denied the accusation",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0180",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "cornerstone",
+      "back": "n.",
+      "example": "a cornerstone of fan culture",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0181",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "epic saga",
+      "back": "n.",
+      "example": "an epic saga of love and hate",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0182",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "end up doing",
+      "back": "phr.",
+      "example": "ended up crying in each other's arms",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0183",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "panel",
+      "back": "n.",
+      "example": "a panel of stars and psychologists",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0184",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "comment on",
+      "back": "phr.",
+      "example": "comment on their interactions",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0185",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "deal a blow to",
+      "back": "phr.",
+      "example": "deal a major blow to his career",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0186",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "share / stock",
+      "back": "n.",
+      "example": "Nvidia's shares surged",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0187",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "equities",
+      "back": "n.",
+      "example": "European equities",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0188",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "opening bell",
+      "back": "n.",
+      "example": "at the opening bell",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0189",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "surge",
+      "back": "v.",
+      "example": "shares surged by around 28%",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0190",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "jump",
+      "back": "v.",
+      "example": "the S&P 500 jumped by 5%",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0191",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be up",
+      "back": "phr.",
+      "example": "the NASDAQ 100 was up by 7%",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0192",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "rally",
+      "back": "n./v.",
+      "example": "Nvidia's rally",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0193",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "slide",
+      "back": "n./v.",
+      "example": "reverses the slide",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0194",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "reverse",
+      "back": "v.",
+      "example": "partly reverses the slide",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0195",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "boom",
+      "back": "n.",
+      "example": "the global AI boom",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0196",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "stoke",
+      "back": "v.",
+      "example": "stoked the global AI boom",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0197",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "come to light",
+      "back": "phr.",
+      "example": "affairs came to light",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0198",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "oust",
+      "back": "v.",
+      "example": "preparing to oust CEO",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0199",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "reinstate",
+      "back": "v.",
+      "example": "was reinstated as Nvidia's boss",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0200",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "rule out",
+      "back": "phr.",
+      "example": "explicitly ruled out his return",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0201",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "U-turn",
+      "back": "n.",
+      "example": "the U-turn comes after…",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0202",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "explicitly",
+      "back": "adv.",
+      "example": "explicitly ruled out",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0203",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "senior levels",
+      "back": "n.",
+      "example": "input from senior levels",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0204",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "board",
+      "back": "n.",
+      "example": "the chipmaker's board",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0205",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "pose a risk",
+      "back": "phr.",
+      "example": "pose no national security risk",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0206",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "national security",
+      "back": "n.",
+      "example": "national security risk",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0207",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "extramarital affairs",
+      "back": "n.",
+      "example": "after two extramarital affairs",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0208",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "suspected",
+      "back": "adj.",
+      "example": "a suspected Chinese spy",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0209",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "departure",
+      "back": "n.",
+      "example": "his departure",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0210",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be honoured to do",
+      "back": "phr.",
+      "example": "honoured to be back",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0211",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "praise",
+      "back": "v.",
+      "example": "Trump praised the decision",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0212",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "treasure",
+      "back": "n./v.",
+      "example": "a National Treasure",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0213",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "be seen / regarded as",
+      "back": "phr.",
+      "example": "is seen by many as…",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0214",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be known for",
+      "back": "phr.",
+      "example": "known for his leather jackets",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0215",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "co-founder",
+      "back": "n.",
+      "example": "a co-founder of Nvidia",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0216",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "chipmaker",
+      "back": "n.",
+      "example": "the chipmaker",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0217",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "geopolitical",
+      "back": "adj.",
+      "example": "a geopolitical star",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0218",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "arms race",
+      "back": "n.",
+      "example": "the AI arms race",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0219",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "component",
+      "back": "n.",
+      "example": "the central component",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0220",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be packed with",
+      "back": "phr.",
+      "example": "packed with billions of transistors",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0221",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "bring down the curtain on",
+      "back": "phr.",
+      "example": "bring down the curtain on an era",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0222",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be at odds with",
+      "back": "与……意见不一致",
+      "example": "remained at odds over the accusation",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0223",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "end up doing sth",
+      "back": "最终做某事",
+      "example": "ended up crying in each other's arms",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0224",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "deal a major blow to",
+      "back": "给……以重大打击",
+      "example": "deal a major blow to his career",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0225",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "comment on sth",
+      "back": "对……发表评论",
+      "example": "comment on their interactions",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0226",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "oust sb from sth",
+      "back": "把某人从职位上罢免",
+      "example": "board is preparing to oust CEO",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0227",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be familiar with",
+      "back": "熟悉",
+      "example": "people familiar with the matter",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0228",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "see / regard / view … as",
+      "back": "把……视为",
+      "example": "is seen by many as the face of the AI arms race",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0229",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "stoke sth",
+      "back": "点燃、助长",
+      "example": "stoked the global AI boom",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0230",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "be in need of",
+      "back": "需要",
+      "example": "in need of a new leader",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0231",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "reinstate sb as sth",
+      "back": "使某人复职为",
+      "example": "was reinstated as Nvidia's boss",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0232",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "rule out sth",
+      "back": "排除、不予考虑",
+      "example": "explicitly ruled out his return",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0233",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "pose a risk to",
+      "back": "对……构成风险",
+      "example": "pose no national security risk",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0234",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "describe / depict / portray as",
+      "back": "把……描绘成",
+      "example": "described it as an epic saga",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0235",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "go viral",
+      "back": "走红、刷屏",
+      "example": "China's latest viral reality show",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0236",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "surge / jump / soar / rocket",
+      "back": "暴涨、激增",
+      "example": "shares surged; the S&P 500 jumped",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0237",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "lift sth",
+      "back": "推高、带动",
+      "example": "lifting American and European equities",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0238",
+      "type": "expression",
+      "difficulty": "core",
+      "front": "people familiar with the matter",
+      "back": "知情人士",
+      "example": "",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0239",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "geopolitical star",
+      "back": "地缘政治明星",
+      "example": "",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0240",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "graphics processing units (GPU)",
+      "back": "图形处理器",
+      "example": "",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0241",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "suspected spy",
+      "back": "疑似间谍",
+      "example": "",
+      "explanation": "",
+      "source": "外刊精读词汇讲义_中文选项版_附50题(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0242",
+      "type": "vocab",
+      "difficulty": "core",
       "front": "reality show",
       "back": "真人秀",
       "example": "The new reality show features celebrities traveling together.",
@@ -1838,7 +2663,7 @@
       "topic": ""
     },
     {
-      "id": "c_0168",
+      "id": "c_0243",
       "type": "vocab",
       "difficulty": "core",
       "front": "variety show",
@@ -1849,29 +2674,7 @@
       "topic": ""
     },
     {
-      "id": "c_0169",
-      "type": "vocab",
-      "difficulty": "core",
-      "front": "debut",
-      "back": "首播；首次亮相",
-      "example": "The program will debut on Mango TV. / make one's debut",
-      "explanation": "",
-      "source": "阅读1",
-      "topic": ""
-    },
-    {
-      "id": "c_0170",
-      "type": "vocab",
-      "difficulty": "core",
-      "front": "air",
-      "back": "播放；播出",
-      "example": "The episode aired yesterday on the platform.",
-      "explanation": "",
-      "source": "阅读1",
-      "topic": ""
-    },
-    {
-      "id": "c_0171",
+      "id": "c_0244",
       "type": "vocab",
       "difficulty": "core",
       "front": "stream",
@@ -1882,7 +2685,7 @@
       "topic": ""
     },
     {
-      "id": "c_0172",
+      "id": "c_0245",
       "type": "vocab",
       "difficulty": "core",
       "front": "producer",
@@ -1893,7 +2696,7 @@
       "topic": ""
     },
     {
-      "id": "c_0173",
+      "id": "c_0246",
       "type": "vocab",
       "difficulty": "core",
       "front": "guest",
@@ -1904,7 +2707,7 @@
       "topic": ""
     },
     {
-      "id": "c_0174",
+      "id": "c_0247",
       "type": "vocab",
       "difficulty": "core",
       "front": "production team",
@@ -1915,7 +2718,7 @@
       "topic": ""
     },
     {
-      "id": "c_0175",
+      "id": "c_0248",
       "type": "vocab",
       "difficulty": "core",
       "front": "friendship",
@@ -1926,7 +2729,7 @@
       "topic": ""
     },
     {
-      "id": "c_0176",
+      "id": "c_0249",
       "type": "vocab",
       "difficulty": "core",
       "front": "romance",
@@ -1937,7 +2740,7 @@
       "topic": ""
     },
     {
-      "id": "c_0177",
+      "id": "c_0250",
       "type": "vocab",
       "difficulty": "core",
       "front": "fallen out",
@@ -1948,7 +2751,7 @@
       "topic": ""
     },
     {
-      "id": "c_0178",
+      "id": "c_0251",
       "type": "vocab",
       "difficulty": "core",
       "front": "former",
@@ -1959,7 +2762,7 @@
       "topic": ""
     },
     {
-      "id": "c_0179",
+      "id": "c_0252",
       "type": "vocab",
       "difficulty": "core",
       "front": "ex",
@@ -1970,7 +2773,7 @@
       "topic": ""
     },
     {
-      "id": "c_0180",
+      "id": "c_0253",
       "type": "vocab",
       "difficulty": "core",
       "front": "interaction",
@@ -1981,18 +2784,579 @@
       "topic": ""
     },
     {
-      "id": "c_0181",
+      "id": "c_0254",
       "type": "vocab",
       "difficulty": "core",
-      "front": "panel",
-      "back": "专家团；点评小组",
-      "example": "A panel of experts commented on the guests.",
+      "front": "cork",
+      "back": "n.",
+      "example": "",
       "explanation": "",
-      "source": "阅读1",
+      "source": "阅读3(1)",
       "topic": ""
     },
     {
-      "id": "c_0182",
+      "id": "c_0255",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "seal",
+      "back": "v./n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0256",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "husk",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0257",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "remove",
+      "back": "v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0258",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "remarkable",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0259",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "material",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0260",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "tough",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0261",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "hard",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0262",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "resistant",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0263",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "fire resistant",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0264",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "productive",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0265",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "effective",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0266",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "quality",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0267",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "advantage",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0268",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "disadvantage",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0269",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "produce",
+      "back": "v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0270",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "recycle",
+      "back": "v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0271",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "traditional",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0272",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "image",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0273",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "aid",
+      "back": "n./v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0274",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "prevent",
+      "back": "v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0275",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "stop",
+      "back": "v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0276",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "desertification",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0277",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "biodiversity",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0278",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "habitat",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0279",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "purpose",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0280",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "increase",
+      "back": "v./n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0281",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "decrease",
+      "back": "v./n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0282",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "decline",
+      "back": "v./n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0283",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "range",
+      "back": "v./n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0284",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "pirate",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0285",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "hunter",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0286",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "alien species",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0287",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "predator",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0288",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "nest",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0289",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "extinct",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0290",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "balance",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0291",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "difficulty",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0292",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "danger",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0293",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "protect",
+      "back": "v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0294",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "traditional image",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0295",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "fire",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0296",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "honeycomb",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0297",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "coffin",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0298",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "ancient",
+      "back": "adj.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0299",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "metal",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0300",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "aluminium",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0301",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "cap",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0302",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "taste",
+      "back": "n./v.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0303",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "rainforest",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0304",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "tortoise",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0305",
+      "type": "vocab",
+      "difficulty": "core",
+      "front": "soup",
+      "back": "n.",
+      "example": "",
+      "explanation": "",
+      "source": "阅读3(1)",
+      "topic": ""
+    },
+    {
+      "id": "c_0306",
       "type": "vocab",
       "difficulty": "core",
       "front": "exhibition",
@@ -2003,7 +3367,7 @@
       "topic": ""
     },
     {
-      "id": "c_0183",
+      "id": "c_0307",
       "type": "vocab",
       "difficulty": "core",
       "front": "vivid",
@@ -2014,7 +3378,7 @@
       "topic": ""
     },
     {
-      "id": "c_0184",
+      "id": "c_0308",
       "type": "vocab",
       "difficulty": "core",
       "front": "pastime",
@@ -2025,7 +3389,7 @@
       "topic": ""
     },
     {
-      "id": "c_0185",
+      "id": "c_0309",
       "type": "vocab",
       "difficulty": "core",
       "front": "atmosphere",
@@ -2036,7 +3400,7 @@
       "topic": ""
     },
     {
-      "id": "c_0186",
+      "id": "c_0310",
       "type": "expression",
       "difficulty": "core",
       "front": "Nothing beats the real thing.",
@@ -2047,7 +3411,7 @@
       "topic": ""
     },
     {
-      "id": "c_0187",
+      "id": "c_0311",
       "type": "vocab",
       "difficulty": "core",
       "front": "wander around",
@@ -2058,7 +3422,7 @@
       "topic": ""
     },
     {
-      "id": "c_0188",
+      "id": "c_0312",
       "type": "vocab",
       "difficulty": "core",
       "front": "recently",
@@ -2069,7 +3433,7 @@
       "topic": ""
     },
     {
-      "id": "c_0189",
+      "id": "c_0313",
       "type": "vocab",
       "difficulty": "core",
       "front": "routine",
@@ -2080,7 +3444,7 @@
       "topic": ""
     },
     {
-      "id": "c_0190",
+      "id": "c_0314",
       "type": "vocab",
       "difficulty": "core",
       "front": "cramming",
@@ -2091,7 +3455,7 @@
       "topic": ""
     },
     {
-      "id": "c_0191",
+      "id": "c_0315",
       "type": "vocab",
       "difficulty": "core",
       "front": "stare at",
@@ -2102,7 +3466,7 @@
       "topic": ""
     },
     {
-      "id": "c_0192",
+      "id": "c_0316",
       "type": "vocab",
       "difficulty": "core",
       "front": "close",
@@ -2113,7 +3477,7 @@
       "topic": ""
     },
     {
-      "id": "c_0193",
+      "id": "c_0317",
       "type": "vocab",
       "difficulty": "core",
       "front": "next to",
@@ -2124,7 +3488,7 @@
       "topic": ""
     },
     {
-      "id": "c_0194",
+      "id": "c_0318",
       "type": "vocab",
       "difficulty": "core",
       "front": "on my own",
@@ -2135,7 +3499,7 @@
       "topic": ""
     },
     {
-      "id": "c_0195",
+      "id": "c_0319",
       "type": "vocab",
       "difficulty": "core",
       "front": "a huge fan of",
@@ -2146,7 +3510,7 @@
       "topic": ""
     },
     {
-      "id": "c_0196",
+      "id": "c_0320",
       "type": "vocab",
       "difficulty": "core",
       "front": "give up",
@@ -2157,7 +3521,7 @@
       "topic": ""
     },
     {
-      "id": "c_0197",
+      "id": "c_0321",
       "type": "vocab",
       "difficulty": "core",
       "front": "positive",
@@ -2168,7 +3532,7 @@
       "topic": ""
     },
     {
-      "id": "c_0198",
+      "id": "c_0322",
       "type": "vocab",
       "difficulty": "core",
       "front": "meet one's needs",
@@ -2179,7 +3543,7 @@
       "topic": ""
     },
     {
-      "id": "c_0199",
+      "id": "c_0323",
       "type": "vocab",
       "difficulty": "core",
       "front": "doodle",
@@ -2190,7 +3554,7 @@
       "topic": ""
     },
     {
-      "id": "c_0200",
+      "id": "c_0324",
       "type": "vocab",
       "difficulty": "core",
       "front": "ball point pen",
@@ -2201,7 +3565,7 @@
       "topic": ""
     },
     {
-      "id": "c_0201",
+      "id": "c_0325",
       "type": "vocab",
       "difficulty": "core",
       "front": "take notes",
@@ -2212,7 +3576,7 @@
       "topic": ""
     },
     {
-      "id": "c_0202",
+      "id": "c_0326",
       "type": "vocab",
       "difficulty": "core",
       "front": "incredibly",
@@ -2223,7 +3587,7 @@
       "topic": ""
     },
     {
-      "id": "c_0203",
+      "id": "c_0327",
       "type": "vocab",
       "difficulty": "core",
       "front": "pandemic",
@@ -2234,7 +3598,7 @@
       "topic": ""
     },
     {
-      "id": "c_0204",
+      "id": "c_0328",
       "type": "vocab",
       "difficulty": "core",
       "front": "during",
@@ -2245,7 +3609,7 @@
       "topic": ""
     },
     {
-      "id": "c_0205",
+      "id": "c_0329",
       "type": "vocab",
       "difficulty": "core",
       "front": "per session",
@@ -2256,7 +3620,7 @@
       "topic": ""
     },
     {
-      "id": "c_0206",
+      "id": "c_0330",
       "type": "vocab",
       "difficulty": "core",
       "front": "part-time cleaner",
@@ -2267,7 +3631,7 @@
       "topic": ""
     },
     {
-      "id": "c_0207",
+      "id": "c_0331",
       "type": "vocab",
       "difficulty": "core",
       "front": "robot vacuum",
@@ -2278,7 +3642,7 @@
       "topic": ""
     },
     {
-      "id": "c_0208",
+      "id": "c_0332",
       "type": "vocab",
       "difficulty": "core",
       "front": "outsource chores",
@@ -2289,7 +3653,7 @@
       "topic": ""
     },
     {
-      "id": "c_0209",
+      "id": "c_0333",
       "type": "vocab",
       "difficulty": "core",
       "front": "buy time with money",
@@ -2300,7 +3664,7 @@
       "topic": ""
     },
     {
-      "id": "c_0210",
+      "id": "c_0334",
       "type": "vocab",
       "difficulty": "core",
       "front": "limited energy",
@@ -2311,7 +3675,7 @@
       "topic": ""
     },
     {
-      "id": "c_0211",
+      "id": "c_0335",
       "type": "vocab",
       "difficulty": "core",
       "front": "enter a flow state",
@@ -2322,7 +3686,7 @@
       "topic": ""
     },
     {
-      "id": "c_0212",
+      "id": "c_0336",
       "type": "expression",
       "difficulty": "core",
       "front": "be immersed in the present",
@@ -2333,7 +3697,7 @@
       "topic": ""
     },
     {
-      "id": "c_0213",
+      "id": "c_0337",
       "type": "vocab",
       "difficulty": "core",
       "front": "abstract art",
@@ -2344,7 +3708,7 @@
       "topic": ""
     },
     {
-      "id": "c_0214",
+      "id": "c_0338",
       "type": "vocab",
       "difficulty": "core",
       "front": "art exhibition",
@@ -2355,7 +3719,7 @@
       "topic": ""
     },
     {
-      "id": "c_0215",
+      "id": "c_0339",
       "type": "vocab",
       "difficulty": "core",
       "front": "aesthetic appeal",
@@ -2366,7 +3730,7 @@
       "topic": ""
     },
     {
-      "id": "c_0216",
+      "id": "c_0340",
       "type": "vocab",
       "difficulty": "core",
       "front": "creative expression",
@@ -2377,7 +3741,7 @@
       "topic": ""
     },
     {
-      "id": "c_0217",
+      "id": "c_0341",
       "type": "vocab",
       "difficulty": "core",
       "front": "draw sketches / doodle",
@@ -2388,7 +3752,7 @@
       "topic": ""
     },
     {
-      "id": "c_0218",
+      "id": "c_0342",
       "type": "vocab",
       "difficulty": "core",
       "front": "local galleries",
@@ -2399,7 +3763,7 @@
       "topic": ""
     },
     {
-      "id": "c_0219",
+      "id": "c_0343",
       "type": "vocab",
       "difficulty": "core",
       "front": "automate daily tasks",
@@ -2410,7 +3774,7 @@
       "topic": ""
     },
     {
-      "id": "c_0220",
+      "id": "c_0344",
       "type": "vocab",
       "difficulty": "core",
       "front": "information overload",
@@ -2421,7 +3785,7 @@
       "topic": ""
     },
     {
-      "id": "c_0221",
+      "id": "c_0345",
       "type": "vocab",
       "difficulty": "core",
       "front": "potential risk",
@@ -2432,7 +3796,7 @@
       "topic": ""
     },
     {
-      "id": "c_0222",
+      "id": "c_0346",
       "type": "vocab",
       "difficulty": "core",
       "front": "boost efficiency",
@@ -2443,7 +3807,7 @@
       "topic": ""
     },
     {
-      "id": "c_0223",
+      "id": "c_0347",
       "type": "vocab",
       "difficulty": "core",
       "front": "cutting-edge tech",
@@ -2454,7 +3818,7 @@
       "topic": ""
     },
     {
-      "id": "c_0224",
+      "id": "c_0348",
       "type": "vocab",
       "difficulty": "core",
       "front": "appreciate (art)",
@@ -2465,7 +3829,7 @@
       "topic": ""
     },
     {
-      "id": "c_0225",
+      "id": "c_0349",
       "type": "vocab",
       "difficulty": "core",
       "front": "mental well-being",
@@ -2476,7 +3840,7 @@
       "topic": ""
     },
     {
-      "id": "c_0226",
+      "id": "c_0350",
       "type": "vocab",
       "difficulty": "core",
       "front": "physical well-being",
@@ -2487,7 +3851,7 @@
       "topic": ""
     },
     {
-      "id": "c_0227",
+      "id": "c_0351",
       "type": "vocab",
       "difficulty": "core",
       "front": "anxiety",
@@ -2498,7 +3862,7 @@
       "topic": ""
     },
     {
-      "id": "c_0228",
+      "id": "c_0352",
       "type": "vocab",
       "difficulty": "core",
       "front": "depression",
@@ -2509,7 +3873,7 @@
       "topic": ""
     },
     {
-      "id": "c_0229",
+      "id": "c_0353",
       "type": "vocab",
       "difficulty": "core",
       "front": "burn out",
@@ -2520,7 +3884,7 @@
       "topic": ""
     },
     {
-      "id": "c_0230",
+      "id": "c_0354",
       "type": "vocab",
       "difficulty": "core",
       "front": "emotional outlet",
@@ -2531,7 +3895,7 @@
       "topic": ""
     },
     {
-      "id": "c_0231",
+      "id": "c_0355",
       "type": "vocab",
       "difficulty": "core",
       "front": "privacy",
@@ -2542,7 +3906,7 @@
       "topic": ""
     },
     {
-      "id": "c_0232",
+      "id": "c_0356",
       "type": "vocab",
       "difficulty": "core",
       "front": "stress / stressed",
@@ -2553,7 +3917,7 @@
       "topic": ""
     },
     {
-      "id": "c_0233",
+      "id": "c_0357",
       "type": "vocab",
       "difficulty": "core",
       "front": "inner reflection",
@@ -2564,7 +3928,7 @@
       "topic": ""
     },
     {
-      "id": "c_0234",
+      "id": "c_0358",
       "type": "vocab",
       "difficulty": "core",
       "front": "grab a bite",
@@ -2575,7 +3939,7 @@
       "topic": ""
     },
     {
-      "id": "c_0235",
+      "id": "c_0359",
       "type": "vocab",
       "difficulty": "core",
       "front": "chat",
@@ -2586,7 +3950,7 @@
       "topic": ""
     },
     {
-      "id": "c_0236",
+      "id": "c_0360",
       "type": "vocab",
       "difficulty": "core",
       "front": "chitchat",
@@ -2597,7 +3961,7 @@
       "topic": ""
     },
     {
-      "id": "c_0237",
+      "id": "c_0361",
       "type": "vocab",
       "difficulty": "core",
       "front": "at my will",
@@ -2608,7 +3972,7 @@
       "topic": ""
     },
     {
-      "id": "c_0238",
+      "id": "c_0362",
       "type": "vocab",
       "difficulty": "core",
       "front": "sip",
@@ -2619,18 +3983,7 @@
       "topic": ""
     },
     {
-      "id": "c_0239",
-      "type": "vocab",
-      "difficulty": "core",
-      "front": "praise",
-      "back": "夸奖、赞美",
-      "example": "I always praise my kid when he tells the truth.",
-      "explanation": "",
-      "source": "口语2(1)",
-      "topic": ""
-    },
-    {
-      "id": "c_0240",
+      "id": "c_0363",
       "type": "vocab",
       "difficulty": "core",
       "front": "make full use of",
@@ -2641,7 +3994,7 @@
       "topic": ""
     },
     {
-      "id": "c_0241",
+      "id": "c_0364",
       "type": "vocab",
       "difficulty": "core",
       "front": "make the most of",
@@ -2652,7 +4005,7 @@
       "topic": ""
     },
     {
-      "id": "c_0242",
+      "id": "c_0365",
       "type": "vocab",
       "difficulty": "core",
       "front": "recharge",
@@ -2663,7 +4016,7 @@
       "topic": ""
     },
     {
-      "id": "c_0243",
+      "id": "c_0366",
       "type": "vocab",
       "difficulty": "core",
       "front": "recharge one's batteries",
@@ -2674,7 +4027,7 @@
       "topic": ""
     },
     {
-      "id": "c_0244",
+      "id": "c_0367",
       "type": "vocab",
       "difficulty": "core",
       "front": "nap",
@@ -2685,7 +4038,7 @@
       "topic": ""
     },
     {
-      "id": "c_0245",
+      "id": "c_0368",
       "type": "expression",
       "difficulty": "core",
       "front": "a good start for the rest of the day",
@@ -2696,7 +4049,7 @@
       "topic": ""
     },
     {
-      "id": "c_0246",
+      "id": "c_0369",
       "type": "vocab",
       "difficulty": "core",
       "front": "keep oneself going",
@@ -2707,7 +4060,7 @@
       "topic": ""
     },
     {
-      "id": "c_0247",
+      "id": "c_0370",
       "type": "vocab",
       "difficulty": "core",
       "front": "immerse oneself in",
@@ -2718,7 +4071,7 @@
       "topic": ""
     },
     {
-      "id": "c_0248",
+      "id": "c_0371",
       "type": "vocab",
       "difficulty": "core",
       "front": "zone out",
@@ -2729,7 +4082,7 @@
       "topic": ""
     },
     {
-      "id": "c_0249",
+      "id": "c_0372",
       "type": "vocab",
       "difficulty": "core",
       "front": "escape from the routine",
@@ -2740,7 +4093,7 @@
       "topic": ""
     },
     {
-      "id": "c_0250",
+      "id": "c_0373",
       "type": "vocab",
       "difficulty": "core",
       "front": "clear one's head",
@@ -2751,7 +4104,7 @@
       "topic": ""
     },
     {
-      "id": "c_0251",
+      "id": "c_0374",
       "type": "expression",
       "difficulty": "core",
       "front": "enjoy / need my own time",
@@ -2762,7 +4115,7 @@
       "topic": ""
     },
     {
-      "id": "c_0252",
+      "id": "c_0375",
       "type": "vocab",
       "difficulty": "core",
       "front": "peace of mind",
@@ -2773,7 +4126,7 @@
       "topic": ""
     },
     {
-      "id": "c_0253",
+      "id": "c_0376",
       "type": "vocab",
       "difficulty": "core",
       "front": "vibe",
@@ -2784,7 +4137,7 @@
       "topic": ""
     },
     {
-      "id": "c_0254",
+      "id": "c_0377",
       "type": "vocab",
       "difficulty": "core",
       "front": "touch",
@@ -2795,7 +4148,7 @@
       "topic": ""
     },
     {
-      "id": "c_0255",
+      "id": "c_0378",
       "type": "vocab",
       "difficulty": "core",
       "front": "cosy",
@@ -2806,7 +4159,7 @@
       "topic": ""
     },
     {
-      "id": "c_0256",
+      "id": "c_0379",
       "type": "vocab",
       "difficulty": "core",
       "front": "laid-back",
@@ -2817,7 +4170,7 @@
       "topic": ""
     },
     {
-      "id": "c_0257",
+      "id": "c_0380",
       "type": "vocab",
       "difficulty": "core",
       "front": "aroma",
@@ -2828,7 +4181,7 @@
       "topic": ""
     },
     {
-      "id": "c_0258",
+      "id": "c_0381",
       "type": "vocab",
       "difficulty": "core",
       "front": "smell",
@@ -2839,7 +4192,7 @@
       "topic": ""
     },
     {
-      "id": "c_0259",
+      "id": "c_0382",
       "type": "vocab",
       "difficulty": "core",
       "front": "fancy",
@@ -2850,7 +4203,7 @@
       "topic": ""
     },
     {
-      "id": "c_0260",
+      "id": "c_0383",
       "type": "vocab",
       "difficulty": "core",
       "front": "hidden gem",
@@ -2861,7 +4214,7 @@
       "topic": ""
     },
     {
-      "id": "c_0261",
+      "id": "c_0384",
       "type": "vocab",
       "difficulty": "core",
       "front": "come across",
@@ -2872,7 +4225,7 @@
       "topic": ""
     },
     {
-      "id": "c_0262",
+      "id": "c_0385",
       "type": "vocab",
       "difficulty": "core",
       "front": "turn into (an alley)",
@@ -2883,7 +4236,7 @@
       "topic": ""
     },
     {
-      "id": "c_0263",
+      "id": "c_0386",
       "type": "vocab",
       "difficulty": "core",
       "front": "tucked away",
@@ -2894,7 +4247,7 @@
       "topic": ""
     },
     {
-      "id": "c_0264",
+      "id": "c_0387",
       "type": "vocab",
       "difficulty": "core",
       "front": "alley",
@@ -2905,7 +4258,7 @@
       "topic": ""
     },
     {
-      "id": "c_0265",
+      "id": "c_0388",
       "type": "vocab",
       "difficulty": "core",
       "front": "out of the way",
@@ -2916,7 +4269,7 @@
       "topic": ""
     },
     {
-      "id": "c_0266",
+      "id": "c_0389",
       "type": "vocab",
       "difficulty": "core",
       "front": "within walking distance",
@@ -2927,7 +4280,7 @@
       "topic": ""
     },
     {
-      "id": "c_0267",
+      "id": "c_0390",
       "type": "vocab",
       "difficulty": "core",
       "front": "tons of",
@@ -2938,7 +4291,7 @@
       "topic": ""
     },
     {
-      "id": "c_0268",
+      "id": "c_0391",
       "type": "vocab",
       "difficulty": "core",
       "front": "worth it",
@@ -2949,18 +4302,7 @@
       "topic": ""
     },
     {
-      "id": "c_0269",
-      "type": "vocab",
-      "difficulty": "core",
-      "front": "be familiar with",
-      "back": "phr. 熟悉（客观了解）",
-      "example": "I'm familiar with her pace and her little habits.",
-      "explanation": "",
-      "source": "口语3(1)",
-      "topic": ""
-    },
-    {
-      "id": "c_0270",
+      "id": "c_0392",
       "type": "vocab",
       "difficulty": "core",
       "front": "be close to",
@@ -2971,7 +4313,7 @@
       "topic": ""
     },
     {
-      "id": "c_0271",
+      "id": "c_0393",
       "type": "vocab",
       "difficulty": "core",
       "front": "get used to",
@@ -2982,7 +4324,7 @@
       "topic": ""
     },
     {
-      "id": "c_0272",
+      "id": "c_0394",
       "type": "vocab",
       "difficulty": "core",
       "front": "pace",
@@ -2993,7 +4335,7 @@
       "topic": ""
     },
     {
-      "id": "c_0273",
+      "id": "c_0395",
       "type": "vocab",
       "difficulty": "core",
       "front": "deep down",
@@ -3004,7 +4346,7 @@
       "topic": ""
     },
     {
-      "id": "c_0274",
+      "id": "c_0396",
       "type": "expression",
       "difficulty": "core",
       "front": "from the bottom of one's heart",
@@ -3015,7 +4357,7 @@
       "topic": ""
     },
     {
-      "id": "c_0275",
+      "id": "c_0397",
       "type": "vocab",
       "difficulty": "core",
       "front": "encourage sb. to do",
@@ -3026,7 +4368,7 @@
       "topic": ""
     },
     {
-      "id": "c_0276",
+      "id": "c_0398",
       "type": "vocab",
       "difficulty": "core",
       "front": "open up",
@@ -3037,7 +4379,7 @@
       "topic": ""
     },
     {
-      "id": "c_0277",
+      "id": "c_0399",
       "type": "vocab",
       "difficulty": "core",
       "front": "surprise me",
@@ -3048,7 +4390,7 @@
       "topic": ""
     },
     {
-      "id": "c_0278",
+      "id": "c_0400",
       "type": "vocab",
       "difficulty": "core",
       "front": "blow sb. away",
@@ -3059,7 +4401,7 @@
       "topic": ""
     },
     {
-      "id": "c_0279",
+      "id": "c_0401",
       "type": "vocab",
       "difficulty": "core",
       "front": "a piece of cake",
@@ -3070,7 +4412,7 @@
       "topic": ""
     },
     {
-      "id": "c_0280",
+      "id": "c_0402",
       "type": "vocab",
       "difficulty": "core",
       "front": "get a tan",
@@ -3081,7 +4423,7 @@
       "topic": ""
     },
     {
-      "id": "c_0281",
+      "id": "c_0403",
       "type": "vocab",
       "difficulty": "core",
       "front": "fair skin",
@@ -3092,7 +4434,7 @@
       "topic": ""
     },
     {
-      "id": "c_0282",
+      "id": "c_0404",
       "type": "expression",
       "difficulty": "core",
       "front": "come down with the flu",
@@ -3103,7 +4445,7 @@
       "topic": ""
     },
     {
-      "id": "c_0283",
+      "id": "c_0405",
       "type": "vocab",
       "difficulty": "core",
       "front": "rapid rail",
@@ -3114,7 +4456,7 @@
       "topic": ""
     },
     {
-      "id": "c_0284",
+      "id": "c_0406",
       "type": "vocab",
       "difficulty": "core",
       "front": "caffeine-sensitive",
@@ -3125,7 +4467,7 @@
       "topic": ""
     },
     {
-      "id": "c_0285",
+      "id": "c_0407",
       "type": "vocab",
       "difficulty": "core",
       "front": "brew / cold brew",
@@ -3137,19 +4479,21 @@
     }
   ],
   "stats": {
-    "total": 285,
+    "total": 407,
     "types": {
-      "vocab": 279,
-      "expression": 6
+      "vocab": 394,
+      "expression": 13
     },
     "sources": {
       "口语99句": 137,
       "Jemma 听力2(1)": 9,
       "听力3(1)": 20,
-      "阅读1": 15,
+      "外刊精读词汇讲义_中文选项版_附50题(1)": 75,
+      "阅读1": 12,
+      "阅读3(1)": 52,
       "Jemma 1h": 23,
-      "口语2(1)": 35,
-      "口语3(1)": 46
+      "口语2(1)": 34,
+      "口语3(1)": 45
     }
   }
 }

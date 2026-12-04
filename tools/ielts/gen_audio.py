@@ -48,6 +48,17 @@ def generate_pcm(text: str, tmpdir: str) -> bytes:
     if ' = ' in clean:
         clean = clean.split(' = ')[0].strip()
 
+    abbrevs = {
+        r'\bsth\b': 'something', r'\bSTH\b': 'something',
+        r'\bsb\b': 'somebody', r'\bSB\b': 'somebody',
+        r'\besp\b': 'especially', r'\bESP\b': 'especially',
+        r'\beg\b': 'for example', r'\be\.g\.\b': 'for example',
+        r'\bvs\b': 'versus', r'\betc\b': 'etcetera',
+        r'\badj\b': 'adjective', r'\badv\b': 'adverb',
+    }
+    for pat, repl in abbrevs.items():
+        clean = re.sub(pat, repl, clean, flags=re.IGNORECASE)
+
     if not clean:
         return b''
 
