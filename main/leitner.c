@@ -56,6 +56,16 @@ void leitner_mark_wrong(leitner_ctx_t *ctx, uint16_t card_index) {
     s->review_count++;
 }
 
+static void log_box_distribution(const char *label, const leitner_ctx_t *ctx) {
+    uint16_t bc[LEITNER_BOX_COUNT] = {0};
+    for (size_t i = 0; i < ctx->card_count; i++) {
+        uint8_t b = ctx->states[i].box;
+        if (b < LEITNER_BOX_COUNT) bc[b]++;
+    }
+    ESP_LOGI(TAG, "%s: N=%u L=%u R=%u G=%u M=%u day=%u",
+             label, bc[0], bc[1], bc[2], bc[3], bc[4], (unsigned)ctx->today);
+}
+
 esp_err_t leitner_save(const leitner_ctx_t *ctx) {
     nvs_handle_t h;
     esp_err_t err = nvs_open(LEITNER_NVS_NS, NVS_READWRITE, &h);
@@ -64,19 +74,27 @@ esp_err_t leitner_save(const leitner_ctx_t *ctx) {
         return err;
     }
 
-    err = nvs_set_blob(h, "states", ctx->states,
-                       ctx->card_count * sizeof(card_state_t));
+    size_t blob_size = ctx->card_count * sizeof(card_state_t);
+    err = nvs_set_blob(h, "states", ctx->states, blob_size);
     if (err != ESP_OK) {
-        ESP_LOGE(TAG, "nvs_set_blob failed: %s", esp_err_to_name(err));
+        ESP_LOGE(TAG, "nvs_set_blob failed (%u bytes): %s",
+                 (unsigned)blob_size, esp_err_to_name(err));
         nvs_close(h);
         return err;
     }
 
     err = nvs_set_u32(h, "today", ctx->today);
-    if (err == ESP_OK) err = nvs_commit(h);
-
     if (err != ESP_OK) {
-        ESP_LOGE(TAG, "nvs commit failed: %s", esp_err_to_name(err));
+        ESP_LOGE(TAG, "nvs_set_u32 failed: %s", esp_err_to_name(err));
+        nvs_close(h);
+        return err;
+    }
+
+    err = nvs_commit(h);
+    if (err != ESP_OK) {
+        ESP_LOGE(TAG, "nvs_commit failed: %s", esp_err_to_name(err));
+    } else {
+        log_box_distribution("SAVED", ctx);
     }
     nvs_close(h);
     return err;
@@ -148,6 +166,7 @@ esp_err_t leitner_load(leitner_ctx_t *ctx) {
     }
 
     nvs_close(h);
+    log_box_distribution("LOADED", ctx);
     return ESP_OK;
 }
 

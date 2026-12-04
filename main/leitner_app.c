@@ -44,7 +44,6 @@ static size_t s_current;
 static uint16_t s_session_correct;
 static uint16_t s_session_reviewed;
 static lv_timer_t *s_advance_timer;
-#define SAVE_INTERVAL 10
 
 static void show_home(void) {
     uint16_t box_counts[LEITNER_BOX_COUNT];
@@ -105,16 +104,14 @@ static void show_result_and_advance(bool correct, uint8_t dest_box) {
     s_advance_timer = lv_timer_create(advance_timer_cb, 800, NULL);
     lv_timer_set_repeat_count(s_advance_timer, 1);
 
-    if (s_session_reviewed % SAVE_INTERVAL == 0) {
-        leitner_save(&s_ctx);
-    }
+    leitner_save(&s_ctx);
 }
 
 static void handle_home_key(bsp_btn_t btn, bsp_btn_ev_t ev) {
     if (ev == BSP_BTN_CLICK && btn == BSP_BTN_OK) {
         if (s_due_count > 0) start_review();
     }
-    if (ev == BSP_BTN_CLICK && btn == BSP_BTN_UP) {
+    if (ev == BSP_BTN_CLICK && (btn == BSP_BTN_UP || btn == BSP_BTN_DOWN)) {
         s_ctx.today++;
         leitner_save(&s_ctx);
         show_home();
@@ -172,12 +169,25 @@ static void handle_review_key(bsp_btn_t btn, bsp_btn_ev_t ev) {
 }
 
 static void handle_done_key(bsp_btn_t btn, bsp_btn_ev_t ev) {
-    if (ev == BSP_BTN_CLICK && btn == BSP_BTN_OK) {
+    if (ev != BSP_BTN_CLICK) return;
+    if (btn == BSP_BTN_OK) {
         show_home();
+    } else if (btn == BSP_BTN_UP || btn == BSP_BTN_DOWN) {
+        s_ctx.today++;
+        leitner_save(&s_ctx);
+        show_home();
+        ESP_LOGI(TAG, "Day advanced to %u (from done)", (unsigned)s_ctx.today);
     }
 }
 
 static void process_input(const input_event_t *input) {
+    static const char *state_names[] = {"HOME", "REVIEW", "DONE"};
+    static const char *btn_names[] = {"UP", "OK", "DN"};
+    const char *sn = s_state < 3 ? state_names[s_state] : "?";
+    const char *bn = input->btn < 3 ? btn_names[input->btn] : "?";
+    ESP_LOGI(TAG, "BTN %s %s state=%s", bn,
+             input->event == BSP_BTN_CLICK ? "click" : "long", sn);
+
     if (!bsp_lvgl_lock(500)) return;
 
     switch (s_state) {

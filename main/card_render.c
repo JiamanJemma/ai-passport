@@ -266,9 +266,9 @@ void card_ui_show_home(card_ui_t *ui, uint16_t due_count,
     lv_label_set_text(ui->box_indicator, "");
 
     if (due_count > 0) {
-        lv_label_set_text(ui->hint_label, "OK: start  UP: next day");
+        lv_label_set_text(ui->hint_label, "OK: start  UP/DN: next day");
     } else {
-        lv_label_set_text(ui->hint_label, "Done today!  UP: next day");
+        lv_label_set_text(ui->hint_label, "Done today!  UP/DN: next day");
     }
     ui->layer = LAYER_FRONT;
 }
