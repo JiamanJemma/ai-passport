@@ -71,10 +71,10 @@ if [ "$SKIP_FLASH" = false ]; then
     PORT=$(ls /dev/cu.usbmodem* 2>/dev/null | head -1 || true)
     if [ -z "$PORT" ]; then
         echo "[6/6] 未检测到设备，跳过刷固件"
-        echo "  连接后手动: idf.py -p /dev/cu.usbmodemXXXX flash"
+        echo "  连接后手动: idf.py -p /dev/cu.usbmodemXXXX app-flash"
     else
-        echo "[6/6] 刷固件 → $PORT ..."
-        idf.py -p "$PORT" flash 2>&1 | tail -3
+        echo "[6/6] 刷固件 → $PORT （仅 app，保留学习进度）..."
+        idf.py -p "$PORT" app-flash 2>&1 | tail -3
     fi
 else
     echo "[6/6] 跳过刷固件（--no-flash）"

@@ -92,23 +92,47 @@ esp_err_t leitner_load(leitner_ctx_t *ctx) {
     if (err != ESP_OK) return err;
 
     size_t required = ctx->card_count * sizeof(card_state_t);
-    size_t len = required;
-    err = nvs_get_blob(h, "states", ctx->states, &len);
+
+    size_t stored_len = 0;
+    err = nvs_get_blob(h, "states", NULL, &stored_len);
     if (err == ESP_ERR_NVS_NOT_FOUND) {
         ESP_LOGI(TAG, "No saved state blob, starting fresh");
         nvs_close(h);
         return ESP_OK;
     }
     if (err != ESP_OK) {
-        ESP_LOGE(TAG, "nvs_get_blob failed: %s", esp_err_to_name(err));
+        ESP_LOGE(TAG, "nvs_get_blob size query failed: %s", esp_err_to_name(err));
         nvs_close(h);
         return err;
     }
 
-    if (len != required) {
-        ESP_LOGW(TAG, "State size mismatch (got %u, want %u), resetting",
-                 (unsigned)len, (unsigned)required);
-        memset(ctx->states, 0, required);
+    if (stored_len == required) {
+        size_t len = required;
+        err = nvs_get_blob(h, "states", ctx->states, &len);
+    } else {
+        size_t old_count = stored_len / sizeof(card_state_t);
+        size_t copy_count = old_count < ctx->card_count ? old_count : ctx->card_count;
+        ESP_LOGW(TAG, "Card count changed (%u -> %u), migrating %u cards",
+                 (unsigned)old_count, (unsigned)ctx->card_count, (unsigned)copy_count);
+
+        void *tmp = malloc(stored_len);
+        if (tmp) {
+            size_t len = stored_len;
+            err = nvs_get_blob(h, "states", tmp, &len);
+            if (err == ESP_OK) {
+                memcpy(ctx->states, tmp, copy_count * sizeof(card_state_t));
+            }
+            free(tmp);
+        } else {
+            ESP_LOGE(TAG, "Failed to alloc migration buffer");
+            err = ESP_ERR_NO_MEM;
+        }
+    }
+
+    if (err != ESP_OK) {
+        ESP_LOGE(TAG, "nvs_get_blob failed: %s", esp_err_to_name(err));
+        nvs_close(h);
+        return err;
     }
 
     uint32_t saved_today = 0;
